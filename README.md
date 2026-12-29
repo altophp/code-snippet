@@ -36,7 +36,7 @@ composer require alto/code-snippet
 
 Code Snippet requires PHP 8.4 or later and installs `alto/language`.
 
-## Quick start
+## Quick Start
 
 Create a snippet, keep its original source position, and select one line:
 
