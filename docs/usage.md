@@ -179,9 +179,10 @@ The package does not provide a JSON import factory or a renderer.
 [Code Highlight](https://altophp.com/code-highlight) can tokenize code, and
 [Code Kit](https://altophp.com/code-kit) can connect those stages to this model.
 
-## Invalid input
+## Check coordinates
 
-Invalid source positions, selected lines, slice ranges, annotation ranges,
-language identifiers, or indentation values raise `InvalidArgumentException`.
-Use `lineCount()` and `strlen($snippet->code())` to check the corresponding
-line and byte boundaries before applying user-provided coordinates.
+Use `lineCount()` and `strlen($snippet->code())` to check the line and
+byte boundaries before applying user-provided coordinates. The constructor
+and editing methods raise `InvalidArgumentException` for positions, lines,
+slices or annotations outside their ranges. Check language identifiers
+and indentation values as well.
